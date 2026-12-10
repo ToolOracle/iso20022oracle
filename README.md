@@ -1,5 +1,7 @@
 # ISO20022Oracle
 
+> **Status (2026-12-10): on hold.** The tools of this server currently answer `tool_unavailable` (only the health check responds); they are not available for use and are not sold. The endpoint below is kept for reference. Current tool classes (FREE / PAID / HOLD): https://tooloracle.io/.well-known/x402.json (`routes[].commercial_class`)
+
 **The first MCP server for ISO 20022 stablecoin compliance.**
 
 12 tools covering SWIFT MT→MX migration, Digital Token Identifiers (ISO 24165), structured address validation, MiCA cross-checks, and Travel Rule compliance.
@@ -93,9 +95,9 @@ curl -X POST https://mcp.feedoracle.io/iso20022/mcp/ \
 
 ## Part of FeedOracle
 
-ISO20022Oracle is part of the [FeedOracle](https://feedoracle.io) compliance evidence infrastructure and the [ToolOracle](https://tooloracle.io) MCP platform (50+ servers, 530+ tools).
+ISO20022Oracle is part of the [FeedOracle](https://feedoracle.io) compliance evidence infrastructure and the [ToolOracle](https://tooloracle.io) MCP platform.
 
-Built with the [FeedOracle Enterprise Trust Layer](https://mcp.feedoracle.io/trust/mcp/) — ES256K signing, Evidence Registry, on-chain anchoring.
+Built with the [FeedOracle Trust Layer](https://mcp.feedoracle.io/trust/mcp/) — ES256K-signed call receipts, Evidence Registry.
 
 ## License
 
